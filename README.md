@@ -1,6 +1,4 @@
 ### Hello, I'm Jacob
 
-🌍Geography, 🗺️Maps, 📡Remote Sensing
-
-JavaScript, SvelteKit, Python, SQL, R
+exploring 🌍Geography and 📡Remote Sensing using Python, SQL, R and JavaScript
 
